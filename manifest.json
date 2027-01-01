@@ -4,7 +4,7 @@
   "description": "منصة مراجعة الدراسات الاجتماعية الشاملة للأستاذ إسلام سعود",
   "start_url": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "theme_color": "#0F2E22",
   "background_color": "#F8FAF9",
   "icons": [
